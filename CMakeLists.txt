@@ -3,10 +3,6 @@ project(rsim_driver
     DESCRIPTION "RSim driver plugins (default-driver, plugin-acc, ...)"
     LANGUAGES CXX)
 
-include(CTest)
-configure_file(${CMAKE_SOURCE_DIR}/cmake/CTestCustom.cmake.in
-               ${CMAKE_BINARY_DIR}/CTestCustom.cmake @ONLY)
-
 set(CMAKE_CXX_STANDARD 17)
 set(CMAKE_CXX_STANDARD_REQUIRED ON)
 set(CMAKE_POSITION_INDEPENDENT_CODE ON)
